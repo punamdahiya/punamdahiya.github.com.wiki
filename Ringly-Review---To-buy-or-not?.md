@@ -9,7 +9,7 @@ I have few apps installed on my Nexus6P Android N,  and those show up in notific
 
 Now that I have narrowed down it to two apps and two colors with same number of vibration, it was good feeling that I know what ringly is telling me ‘You have a new message', ‘Your phone is ringing’ some where in your bag.
 
-I get very few phone calls so I was OK with it but text messages? Hmm I don’t want to be distracted every time I get a new message but it will be good to know if I get one from my family. 
+I get few phone calls and liked that ringly tells me when I am getting one but text messages? Hmm I don’t want to be distracted every time I get a new message but it will be good to know if I get one from my family. 
 
 **Open ringly app** -> turned out either I have options
 
@@ -25,7 +25,7 @@ b) all text messages
 c) for my spouse  
 d) for my kids school  
 
-It took me time to get used to it. Before I buy it, I wish ringly let me receive a) all phone calls and b) text messages only from my favorite contact, than I have only two colors to remember and keep it simple. Yeah simple that's what I want my devices to be!
+It took me time to get used to it. Before I buy it, I wish ringly let me receive a) all phone calls and b) text messages only from my favorite contact, than I have only two colors/patterns to remember and keep it simple. Yeah simple that's what I want my devices to be!
 
 ## Technical Review
 
