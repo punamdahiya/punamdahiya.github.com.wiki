@@ -1,4 +1,4 @@
-# Ringly Review
+# Ringly
 Excellent idea to make a smart jewelry in different colors that looks pretty on your finger. I got opportunity from my project Haiku team to try ['wore out to sea’](https://ringly.com/product/6-out-to-sea) ringly for a week and liked the shade of blue goes well with my favorite wear. For a while you forget that its much more than just jewelry. First time when you see it blink and breathe light, it comes as a pleasant surprise and take a moment to register that ring is alive and telling you something.
 
 ### ok ring, what is it? 
