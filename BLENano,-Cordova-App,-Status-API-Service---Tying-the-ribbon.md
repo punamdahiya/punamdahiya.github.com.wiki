@@ -1,5 +1,5 @@
 
-As part of Haiku beta1, we started building a BLE basic device using BLENano that uses Smartphone to stay connected to its BFF. Device is intended to sending rainbows and setting/seeing status.
+As part of Haiku beta1, we started building a BLE basic device using BLENano that uses Smartphone to stay connected to its BFF. Device is intended to send rainbows and setting/seeing friends' status.
 
 https://docs.google.com/document/d/1dCmr76uBciy4NFHC2mbyw33ZElRigiVzZxvCOsa2SqU/edit
 
