@@ -8,12 +8,14 @@ BEL Device Status Flow - Image showing the brainstorm and initial flow discussio
 
 [Link to Video](http://youtu.be/B1qS--DboT4) showing basic status flow (minus slot and decal) communications between two BLENano (Client 3 and Client 4) and Html Test Client (Client0). Cordova app communicates with cloud service to get and update the BLE device status.
 
-BLENano
+BLENano Buzzy-Pixel
 
+https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/Arduino/BLE-Buzzy-Pixel
 
+BLE Buzzy-Pixel Cordova App
 
-Cordova App
-
+https://github.com/mozilla/project_haiku.iot/tree/master/Bluetooth/nRF51822/PhoneGap/BLE-Buzzy-Pixel
 
 Status API Service
 
+https://github.com/mozilla/project_haiku_status_api.iot/tree/exp4-noslots
